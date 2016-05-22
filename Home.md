@@ -23,3 +23,7 @@ This project will serve as an online address book, where users can store contact
 *or*
 
 * Submit a pull request off the [dev](https://github.com/discord-csharp/pouarf/tree/dev) branch
+
+**Where did you get the name Pouarf?**
+
+![pouarf name](http://i.imgur.com/FXhjytP.jpg)
